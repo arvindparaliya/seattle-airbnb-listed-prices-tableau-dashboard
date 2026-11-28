@@ -5,6 +5,7 @@ A one-page Tableau dashboard of typical **listed** nightly prices for Seattle Ai
 **Live Dashboard Link:** https://public.tableau.com:9443/views/SeattleAirbnbListedPrices2016/Dashboard1?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 
 **Data:** [Airbnb Listings 2016 Dataset on Kaggle](https://www.kaggle.com/datasets/alexanderfreberg/airbnb-listings-2016-dataset) (a listings table and a calendar table)
+
 **Tools:** Tableau Public
 
 ![Dashboard](dashboard/Dashboard.png)
